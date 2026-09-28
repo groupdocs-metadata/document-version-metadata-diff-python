@@ -12,7 +12,7 @@
 
 ## 🚀 Quick Start
 
-document-version-metadata-diff-python is a runnable Python demo that answers one question fast: what changed in a document's metadata between two revisions? Install `groupdocs-metadata-net==26.5`, run `python main.py`, and the seeded pair of DOCX revisions produces a classified property diff, two forensic reports, and JSON plus CSV exports, each step asserted with a PASS line.
+document-version-metadata-diff-python is a runnable Python demo that answers one question fast: what changed in a document's metadata between two revisions? Install `groupdocs-metadata-net==26.9.0`, run `python main.py`, and the seeded pair of DOCX revisions produces a classified property diff, two forensic reports, and JSON plus CSV exports, each step asserted with a PASS line.
 
 ## ✨ What You'll Learn
 
@@ -54,7 +54,7 @@ A complete two-revision diff pipeline in six small functions. Tag-driven detecto
 
 ## ⚙️ Prerequisites
 
-You need Python 3 (any actively supported CPython with pip) and the package: `pip install groupdocs-metadata-net==26.5`. A license is optional. Evaluation mode runs everything here, and setting `LICENSE_PATH` in `main.py` lifts the evaluation limits.
+You need Python 3 (any actively supported CPython with pip) and the package: `pip install groupdocs-metadata-net==26.9.0`. A license is optional. Evaluation mode runs everything here, and setting `LICENSE_PATH` in `main.py` lifts the evaluation limits.
 
 ## 📁 Repository Structure
 
@@ -79,7 +79,7 @@ document-version-metadata-diff-python/
 ### File Overview
 
 - **main.py** – drives all six functions against the sample pair and asserts each result
-- **requirements.txt** – pins `groupdocs-metadata-net==26.5`
+- **requirements.txt** – pins `groupdocs-metadata-net==26.9.0`
 - **methods/extract_all_metadata.py** – property tree to dict
 - **methods/compare_metadata_sets.py** – the `MetadataDiff` builder
 - **methods/detect_ownership_changes.py** – identity-change detector
